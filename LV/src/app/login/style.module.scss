@@ -1,0 +1,16 @@
+@import "../../styles/globalVariables.module.scss";
+.login_container {
+    font: $font-inter;
+    border: 2px solid red;
+    width: 100vw;
+    height: 100vh;
+    background-color: $brand-4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    img {
+        height: 100%;
+        position: fixed;
+    }
+}

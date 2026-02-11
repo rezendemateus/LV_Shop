@@ -1,7 +1,12 @@
 import "./App.css";
+import Login from "./app/login/page";
 
 function App() {
-    return <></>;
+    return (
+        <>
+            <Login />
+        </>
+    );
 }
 
 export default App;

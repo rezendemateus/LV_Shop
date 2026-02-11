@@ -1,11 +1,11 @@
-import Input from "../Global/Input/index";
-import styles from "../LoginForm/styles.modules.scss";
+import { Input } from "../Global/Input/index";
+import styles from "../LoginForm/style.module.scss";
 
-const LoginForm = () => {
+export const LoginForm = () => {
     return (
         <>
-            <div className={styles.container_form}>
-                <Input />
+            <div className={styles.login_form}>
+                <Input name="email" type="email" label="E-mail" />
             </div>
         </>
     );
