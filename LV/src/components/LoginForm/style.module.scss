@@ -1,4 +1,4 @@
-// @import "../../style/globalVariables.module.scss";
+@import "../../styles/globalVariables.module.scss";
 
 .login_form {
     min-width: 324px;
@@ -8,9 +8,28 @@
     border-radius: 10px;
     display: flex;
     flex-direction: column;
+    align-items: center;
+    gap: 40px;
     padding: 10px;
     // background-color: rgba($grey-6, 0.5);
+    background-color: rgba($grey-6, 0.3);
     -webkit-backdrop-filter: blur(5px);
-    // filter: drop-shadow(0 0 20px rgba($grey-0, 0.5));
-    backdrop-filter: blur(5px);
+    // filter: drop-shadow(0 0 20px rgba($grey-0, 0.8));
+    backdrop-filter: blur(10px);
+    color: $brand-2;
+    font-family: $font-inter;
+
+    h1 {
+        font-size: 2rem;
+        font-weight: 800;
+    }
+
+    .registerandforgot {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        font-size: 0.75rem;
+        font-weight: 100;
+        width: 140px;
+    }
 }

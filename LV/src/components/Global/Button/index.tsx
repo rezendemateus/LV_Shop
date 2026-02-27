@@ -1,3 +1,5 @@
+import styles from "./style.module.scss";
+
 interface iButtonInterface {
     type?: "submit" | "reset" | "button" | undefined;
     name?: string;
@@ -6,7 +8,9 @@ interface iButtonInterface {
 export const Button = (data: iButtonInterface) => {
     return (
         <>
-            <button type={data.type}></button>
+            <button className={styles.button} type={data.type}>
+                {data.name}
+            </button>
         </>
     );
 };
