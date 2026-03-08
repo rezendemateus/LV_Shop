@@ -1,7 +1,7 @@
 @import "../../styles/globalVariables.module.scss";
 .login_container {
     font: $font-inter;
-    border: 2px solid red;
+
     width: 100vw;
     height: 100vh;
     background-color: $brand-4;
@@ -10,6 +10,7 @@
     justify-content: center;
 
     img {
+        width: 100%;
         height: 100%;
         position: fixed;
     }
